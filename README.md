@@ -1,11 +1,16 @@
-# Serata
+# Serata — Organizzatore di serate
+
+**🎲 Sito: https://smurfolo.github.io/OrganizzatoreSerate/**
+
+- Ospiti: aprite il link ricevuto (`…/#/e/CODICE`) oppure inserite il codice di 6 caratteri in home.
+- Organizzatore: area admin su https://smurfolo.github.io/OrganizzatoreSerate/#/admin
 
 Web app mobile-first per organizzare serate tra amici: votazioni (cena, giochi, Switch, cinema),
 "chi porta cosa" e locandina da condividere. Specifica completa in [SPEC-serata.md](SPEC-serata.md).
 
 Stack: Vite + React + TypeScript, Tailwind CSS v4, React Router (HashRouter), TanStack Query, Supabase.
 
-## Avvio in locale
+## Sviluppo in locale (solo per chi modifica il codice)
 
 Requisiti: Node 20+, [Supabase CLI](https://supabase.com/docs/guides/cli) e Docker (per Supabase locale).
 
